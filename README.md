@@ -67,25 +67,27 @@ This avoids unnecessary retraining and mimics real-world ML systems.
 
 ## Project Structure
 
+
+```text
 Bank-Marketing-ML/
-│
+|
+├── .gitignore
+├── README.md
+├── main.py
+├── requirements.txt
+|
 ├── data/
 │   ├── bank-full.csv
 │   ├── bank.csv
 │   └── bank-names.txt
-│
-├── notebooks/
-│   ├── 01_data_understanding.ipynb
-│   ├── 02_EDA.ipynb
-│   ├── 03_preprocessing.ipynb
-│   └── 04_Train_Model.ipynb
-│
-├── main.py
-├── model.pkl
-├── requirements.txt
-├── README.md
-└── .gitignore
-
+|
+└── notebooks/
+    ├── 01_data_understanding.ipynb
+    ├── 02_EDA.ipynb
+    ├── 03_preprocessing.ipynb
+    └── 04_Train_Model.ipynb
+```
+  
 
 ------------------------------------------------------------------------
 
